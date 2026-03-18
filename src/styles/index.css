@@ -1,0 +1,14 @@
+@import './fonts.css';
+@import './tailwind.css';
+@import './theme.css';
+
+.day-booked {
+  background-color: rgb(254 202 202) !important; /* red-200 */
+  color: rgb(185 28 28) !important;              /* red-700 */
+  border-radius: 9999px;
+  cursor: not-allowed !important;
+}
+
+.day-booked:hover {
+  background-color: rgb(252 165 165) !important; /* red-300 au hover */
+}
